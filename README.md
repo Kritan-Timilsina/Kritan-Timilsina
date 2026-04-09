@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!--
 **Kritan-Timilsina/Kritan-Timilsina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,46 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Kritan
+
+Engineering Student | Aspiring Software Developer
+
+---
+
+## About
+I am an engineering student with a strong interest in software development and problem solving. My academic work has exposed me to core computer science subjects, and I am currently focused on building a solid foundation in algorithms, systems, and programming.
+
+---
+
+## Skills
+- **Languages:** C, C++, Python, Java  
+- **Core Concepts:** Data Structures & Algorithms, Object-Oriented Programming  
+- **Databases:** MySQL  
+- **Tools:** Git, GitHub, Visual Studio Code  
+
+---
+
+## Current Focus
+- Strengthening Data Structures and Algorithms  
+- Improving problem-solving ability  
+- Building practical projects to apply theoretical knowledge  
+
+---
+
+## Projects
+*(Will be updated as I build and publish projects)*
+
+---
+
+## Education
+- Bachelor’s Degree in Engineering (Ongoing)
+
+---
+
+## Contact
+- Location: Nepal  
+- GitHub: https://github.com/Kritan-Timilsina  
+
+---
+
