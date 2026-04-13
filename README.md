@@ -42,7 +42,12 @@ I am an engineering student with a strong interest in software development and p
 ---
 
 ## Projects
-*(Will be updated as I build and publish projects)*
+
+### 💻 Student Management System (CLI-based)
+A command-line application to manage student records, including adding, updating, and storing data using file handling.
+
+### 🏋️ Workout Tracker (CLI-based)
+A Python-based CLI app to track workouts, users, and calculate total training volume using file handling and OOP concepts.
 
 ---
 
