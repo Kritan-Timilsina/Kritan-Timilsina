@@ -42,6 +42,9 @@ I am an engineering student with a strong interest in software development and p
 ---
 
 ## Projects
+### 🌐 Portfolio Website
+
+A personal portfolio website built using HTML and CSS. It includes sections for an introduction, skills, projects, and contact information, along with links to GitHub, LinkedIn, and email. The design uses basic styling and simple layout structure.
 
 ### 💻 Student Management System (CLI-based)
 A command-line application to manage student records, including adding, updating, and storing data using file handling.
