@@ -47,7 +47,7 @@ I am an engineering student with a strong interest in software development and p
 A personal portfolio website built using HTML and CSS. It includes sections for an introduction, skills, projects, and contact information, along with links to GitHub, LinkedIn, and email. The design uses basic styling and simple layout structure.
 
 ### 💻 Student Management System (CLI-based)
-A command-line application to manage student records, including adding, updating, and storing data using file handling.
+A Python-based command-line application integrated with PostgreSQL for managing student records. It implements full CRUD functionality (Create, Read, Update, Delete) using parameterized SQL queries to ensure secure database operations. The system features modular design, input validation, and formatted tabular output for efficient data presentation and user-friendly interaction.
 
 ### 🏋️ Workout Tracker (CLI-based)
 A Python-based CLI app to track workouts, users, and calculate total training volume using file handling and OOP concepts.
