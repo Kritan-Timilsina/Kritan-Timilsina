@@ -88,3 +88,5 @@ output = Path("assets/language-donut.svg")
 output.parent.mkdir(parents=True, exist_ok=True)
 output.write_text("\n".join(svg), encoding="utf-8")
 print(f"Wrote {output}; aggregated {len(totals)} languages.")
+
+# Workflow update: ensure generated SVG is committed even when it is untracked.
