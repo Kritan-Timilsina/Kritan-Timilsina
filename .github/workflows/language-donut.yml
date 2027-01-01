@@ -1,0 +1,39 @@
+name: Update language donut
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * 1"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/language-donut.yml"
+      - ".github/scripts/generate_language_donut.py"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Generate language chart
+        env:
+          GH_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: \${{ github.repository }}
+        run: python .github/scripts/generate_language_donut.py
+
+      - name: Commit chart if changed
+        run: |
+          if git diff --quiet -- assets/language-donut.svg; then
+            echo "Chart is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/language-donut.svg
+          git commit -m "Update GitHub language donut"
+          git push
