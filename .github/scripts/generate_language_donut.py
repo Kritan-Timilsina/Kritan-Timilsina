@@ -1,4 +1,5 @@
 import json
+import math
 import os
 import urllib.request
 from collections import Counter
@@ -49,11 +50,9 @@ total = sum(value for _, value in top)
 cx, cy, radius, thickness = 160, 180, 112, 34
 
 def point(angle, r):
-    import math
     return cx + r * math.cos(angle), cy + r * math.sin(angle)
 
 def arc_path(start, end):
-    import math
     x1, y1 = point(start, radius)
     x2, y2 = point(end, radius)
     large = 1 if end - start > math.pi else 0
