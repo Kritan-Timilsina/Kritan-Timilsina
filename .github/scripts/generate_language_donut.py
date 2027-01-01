@@ -90,3 +90,44 @@ output.write_text("\n".join(svg), encoding="utf-8")
 print(f"Wrote {output}; aggregated {len(totals)} languages.")
 
 # Workflow update: ensure generated SVG is committed even when it is untracked.
+
+# Generate a dependency-free profile statistics card alongside the language donut.
+profile = get_json(f"{API}/users/{quote(OWNER)}")
+repo_count = 0
+star_count = 0
+fork_count = 0
+page = 1
+while True:
+    repos = get_json(f"{API}/users/{quote(OWNER)}/repos?type=owner&per_page=100&page={page}")
+    if not repos:
+        break
+    for repo in repos:
+        if repo.get("fork"):
+            continue
+        repo_count += 1
+        star_count += repo.get("stargazers_count", 0)
+        fork_count += repo.get("forks_count", 0)
+    if len(repos) < 100:
+        break
+    page += 1
+
+stats = [
+    ("PUBLIC REPOSITORIES", str(repo_count)),
+    ("TOTAL STARS", str(star_count)),
+    ("TOTAL FORKS", str(fork_count)),
+    ("FOLLOWERS", str(profile.get("followers", 0))),
+]
+stats_svg = [
+    '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220">',
+    '<rect width="760" height="220" rx="16" fill="#0d1117"/>',
+    '<text x="32" y="42" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="21" font-weight="700">GitHub Profile Statistics</text>',
+]
+for index, (label, value) in enumerate(stats):
+    x = 32 + index * 184
+    stats_svg.append(f'<rect x="{x}" y="72" width="164" height="104" rx="12" fill="#161b22" stroke="#30363d"/>')
+    stats_svg.append(f'<text x="{x+82}" y="119" fill="#58a6ff" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700">{value}</text>')
+    stats_svg.append(f'<text x="{x+82}" y="146" fill="#8b949e" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700">{label}</text>')
+stats_svg.append('<text x="32" y="202" fill="#8b949e" font-family="Arial,sans-serif" font-size="11">Counts are based on public, non-fork repositories owned by this account.</text>')
+stats_svg.append('</svg>')
+Path("assets/github-stats.svg").write_text("\\n".join(stats_svg), encoding="utf-8")
+print("Wrote assets/github-stats.svg.")
