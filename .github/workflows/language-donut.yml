@@ -22,8 +22,8 @@ jobs:
 
       - name: Generate language chart
         env:
-          GH_TOKEN: \${{ secrets.GITHUB_TOKEN }}
-          GITHUB_REPOSITORY: \${{ github.repository }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: python .github/scripts/generate_language_donut.py
 
       - name: Commit chart if changed
