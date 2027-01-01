@@ -59,7 +59,7 @@ My personal portfolio website project.
 
 The chart below reflects the language distribution in my public GitHub repositories. It represents code volume, not skill level.
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kritan-Timilsina&layout=donut&langs_count=8&theme=github_dark&hide_border=true)](https://github.com/Kritan-Timilsina?tab=repositories)
+![GitHub language distribution](assets/language-donut.svg)
 
 ### GitHub Stats
 
