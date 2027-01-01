@@ -129,5 +129,5 @@ for index, (label, value) in enumerate(stats):
     stats_svg.append(f'<text x="{x+82}" y="146" fill="#8b949e" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700">{label}</text>')
 stats_svg.append('<text x="32" y="202" fill="#8b949e" font-family="Arial,sans-serif" font-size="11">Counts are based on public, non-fork repositories owned by this account.</text>')
 stats_svg.append('</svg>')
-Path("assets/github-stats.svg").write_text("\\n".join(stats_svg), encoding="utf-8")
+Path("assets/github-stats.svg").write_text("\n".join(stats_svg), encoding="utf-8")
 print("Wrote assets/github-stats.svg.")
