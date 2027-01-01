@@ -1,67 +1,82 @@
+# Hi, I'm Kritan 👋
 
+**Computer Engineering Student | Python Developer in Progress | Aspiring Software Engineer**
 
-<!--
-**Kritan-Timilsina/Kritan-Timilsina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student at **Nepal Engineering College, Pokhara University**, interested in software development, problem-solving, and understanding how technology works.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-# Kritan
-
-Engineering Student | Aspiring Software Developer
+I learn by building: experimenting with code, applying concepts from my coursework, debugging my mistakes, and improving projects one step at a time. This profile documents that journey.
 
 ---
 
-## About
-I am an engineering student with a strong interest in software development and problem solving. My academic work has exposed me to core computer science subjects, and I am currently focused on building a solid foundation in algorithms, systems, and programming.
+## 🚀 Current Focus
+
+- Strengthening my **Python** skills and writing cleaner, more maintainable code.
+- Practising **Data Structures and Algorithms**, including DFS, BFS, and problem-solving techniques.
+- Learning Python libraries, currently exploring **NumPy**.
+- Building practical projects and improving my understanding of Git, databases, and software development.
+
+## 🧰 Technologies & Tools
+
+**Programming languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Prolog](https://img.shields.io/badge/Prolog-BF1E2E?style=for-the-badge)
+
+**Libraries, databases & tools**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+## 📌 Projects
+
+### [Student Management System](https://github.com/Kritan-Timilsina/Student-Management-System)
+A command-line application for managing student records, with PostgreSQL integration and CRUD operations.
+
+**Tech:** Python · PostgreSQL
+
+### [Workout Tracker](https://github.com/Kritan-Timilsina/Workout-Tracker--CLI-Based-Fitness-Logger-)
+A CLI-based project for recording and managing workout sessions, exercises, sets, reps, and weights.
+
+**Tech:** Python
+
+### [Learning Python Libraries](https://github.com/Kritan-Timilsina/LearningPythonLibraries)
+A hands-on learning repository containing small examples and exercises while exploring Python libraries, starting with NumPy.
+
+**Tech:** Python · NumPy
+
+### [Portfolio](https://github.com/Kritan-Timilsina/Portfolio)
+My personal portfolio website project.
+
+## 📊 GitHub Statistics
+
+### Most Used Languages
+
+The chart below reflects the language distribution in my public GitHub repositories. It represents code volume, not skill level.
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kritan-Timilsina&layout=donut&langs_count=8&theme=github_dark&hide_border=true)](https://github.com/Kritan-Timilsina?tab=repositories)
+
+### GitHub Stats
+
+![Kritan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kritan-Timilsina&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
 
 ---
 
-## Skills
-- **Languages:** C, C++, Python, Java  
-- **Core Concepts:** Data Structures & Algorithms, Object-Oriented Programming  
-- **Databases:** MySQL  
-- **Tools:** Git, GitHub, Visual Studio Code  
+## 🎓 Education
+
+**Computer Engineering**  
+Nepal Engineering College · Pokhara University
+
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-Kritan--Timilsina-181717?style=for-the-badge&logo=github)](https://github.com/Kritan-Timilsina)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kritan-timilsina-3b37862a4/)
 
 ---
 
-## Current Focus
-- Strengthening Data Structures and Algorithms  
-- Improving problem-solving ability  
-- Building practical projects to apply theoretical knowledge  
-
----
-
-## Projects
-### 🌐 Portfolio Website
-
-A personal portfolio website built using HTML and CSS. It includes sections for an introduction, skills, projects, and contact information, along with links to GitHub, LinkedIn, and email. The design uses basic styling and simple layout structure.
-
-### 💻 Student Management System (CLI-based)
-A Python-based command-line application integrated with PostgreSQL for managing student records. It implements full CRUD functionality (Create, Read, Update, Delete) using parameterized SQL queries to ensure secure database operations. The system features modular design, input validation, and formatted tabular output for efficient data presentation and user-friendly interaction.
-
-### 🏋️ Workout Tracker (CLI-based)
-A Python-based CLI app to track workouts, users, and calculate total training volume using file handling and OOP concepts.
-
----
-
-## Education
-- Bachelor’s Degree in Engineering (Ongoing)
-
----
-
-## Contact
-- Location: Nepal  
-- GitHub: https://github.com/Kritan-Timilsina  
-
----
-
+*Learning consistently. Building incrementally. Improving with every commit.*
