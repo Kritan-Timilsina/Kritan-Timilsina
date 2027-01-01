@@ -63,7 +63,7 @@ The chart below reflects the language distribution in my public GitHub repositor
 
 ### GitHub Stats
 
-![Kritan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kritan-Timilsina&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
+![GitHub profile statistics](assets/github-stats.svg)
 
 ---
 
